@@ -34,13 +34,13 @@ form{
 
 .slide-container{
     display: flex;
-    gap: 20px;
+    gap: 10px;
     align-items: center;
 }
 
 h3{
     color: rgb(207, 124, 16);
-    font-size: 1.7rem;
+    font-size: 1.5rem;
     font-weight: bold;
 }
 
@@ -95,7 +95,7 @@ h3{
     display: block;
     text-decoration: none;
     font-weight: bold;
-    font-size: 2rem;
+    font-size: 1.8rem;
     background-color: transparent;
     color: rgb(207, 124, 16);
     padding: 20px 50px;
@@ -240,7 +240,7 @@ h1{
 }
 
 .cards-container{
-    height: 400px;
+    height: 350px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -249,7 +249,7 @@ h1{
 h1{
     text-align: center;
     color: rgb(207, 124, 16);
-    font-size: 4rem;
+    font-size: 3rem;
 }
 
 .btn-comecar{
