@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo do Desejo</title>
+</head>
+<body>
+    <main class="backgrond-container">
+        <h1>Jogo do Desejo</h1>
+        <div class="cards-container">
+            <div class="loader"></div>
+        </div>
+        <div class="form-container">
+            <form action="/game.html" method="get" target="">
+                <div class="slide-container">
+                    <h3>PARA ELA</h3>
+                    <label for="m" class="toggle-switch">
+                        <input type="checkbox" id="m" name="m"/>
+                        <span class="slider"></span>
+                    </label>
+                    <h3>PARA ELE</h3>
+                </div>
+                <input type="submit" id="reset-btn" value="Recomeçar">
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
